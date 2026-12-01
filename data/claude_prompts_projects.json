@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-11-30T03:08:38.618791",
-  "total_projects": 34424,
+  "last_updated": "2026-12-01T10:24:31.744182",
+  "total_projects": 34425,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240795,6 +240795,12 @@
     "heygen-com/hyperframes": {
       "added_date": "2026-11-30T03:08:38.618783",
       "project_hash": "d001169bfc20cb60a73b1d6e87f1bd3a09a2ebb5993eb62d5d4d8dcf53ff6973",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "rahuchpred/agentic-color-grading": {
+      "added_date": "2026-12-01T10:24:31.744173",
+      "project_hash": "4edd65b48857ac79707ebc84869a1e0c22206ffad35927c6ad0203a25263a177",
       "github_url": "",
       "stars_when_analyzed": 0
     }
