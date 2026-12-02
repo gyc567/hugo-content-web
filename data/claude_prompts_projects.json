@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-01T10:24:31.744182",
-  "total_projects": 34425,
+  "last_updated": "2026-12-02T17:15:16.483918",
+  "total_projects": 34429,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240801,6 +240801,30 @@
     "rahuchpred/agentic-color-grading": {
       "added_date": "2026-12-01T10:24:31.744173",
       "project_hash": "4edd65b48857ac79707ebc84869a1e0c22206ffad35927c6ad0203a25263a177",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "heyxiaoc/not-fade-away": {
+      "added_date": "2026-12-02T17:15:09.276730",
+      "project_hash": "0eb1699649edc8c8eddaa6f568b5297493fd541bfa163264a94d394f276dfca0",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "masonmosen/muse-video-prompt-skill": {
+      "added_date": "2026-12-02T17:15:14.443481",
+      "project_hash": "1deee66ba0dd24d64a9bf3590a29ca37cc201e624bf120e282457d5ce510d849",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "ai-prompt-development/prompt-engineering-guide": {
+      "added_date": "2026-12-02T17:15:15.504798",
+      "project_hash": "dbaf05bcda486f60fc33da1b60d8609e673cbba9146dc8a7dfd0c7d2865dbfe3",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "ai-prompt-development/ai-prompt-development.github.io": {
+      "added_date": "2026-12-02T17:15:16.483907",
+      "project_hash": "5d558741342e21ddf004534ca12fbaa0cdb95f0d426abb0ab763497f0164f42c",
       "github_url": "",
       "stars_when_analyzed": 0
     }
