@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-02T17:15:16.483918",
-  "total_projects": 34429,
+  "last_updated": "2026-12-06T02:59:02.205755",
+  "total_projects": 34431,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240825,6 +240825,18 @@
     "ai-prompt-development/ai-prompt-development.github.io": {
       "added_date": "2026-12-02T17:15:16.483907",
       "project_hash": "5d558741342e21ddf004534ca12fbaa0cdb95f0d426abb0ab763497f0164f42c",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "alchaincyf/obsidian-ai-orange-book": {
+      "added_date": "2026-12-06T02:59:01.252649",
+      "project_hash": "5e4597741360461b1da679b42e2df429354b5a04febb0d45af7d10fba04732de",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "alchaincyf/claude-code-source-analysis-orange-book": {
+      "added_date": "2026-12-06T02:59:02.205746",
+      "project_hash": "697695615f597e726ef2fb3858395937e8b6460d8f8762ccac6c82ab61d9c9cd",
       "github_url": "",
       "stars_when_analyzed": 0
     }

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-11-28T03:43:15.439938",
-  "total_projects": 1066,
+  "last_updated": "2026-12-06T02:58:43.018039",
+  "total_projects": 1067,
   "analyzed_projects": {
     "anthropics/claude-code": {
       "added_date": "2025-08-24T14:23:11.615833",
@@ -6402,6 +6402,12 @@
       "project_hash": "865d783c9fdaf5716f61cc03c4eaf4cceb8f4dd01deca0394efb34033403b1f8",
       "github_url": "https://github.com/mjmirza/app-store-compliance",
       "stars_when_analyzed": 7982
+    },
+    "nyldn/claude-octopus": {
+      "added_date": "2026-12-06T02:58:43.018030",
+      "project_hash": "501f82f3d0cfcbdd53a050027a45476c0f8c59cff5935a55ebb2a10810879532",
+      "github_url": "https://github.com/nyldn/claude-octopus",
+      "stars_when_analyzed": 4542
     }
   }
 }
