@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-06T02:59:02.205755",
-  "total_projects": 34431,
+  "last_updated": "2026-12-07T03:00:20.056921",
+  "total_projects": 34432,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240837,6 +240837,12 @@
     "alchaincyf/claude-code-source-analysis-orange-book": {
       "added_date": "2026-12-06T02:59:02.205746",
       "project_hash": "697695615f597e726ef2fb3858395937e8b6460d8f8762ccac6c82ab61d9c9cd",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "minglink/dsh-workflows": {
+      "added_date": "2026-12-07T03:00:20.056912",
+      "project_hash": "3f48cf56647bbfd6966b4e06a292c08383fb4f964ac8b952939fa480a7f9dfd6",
       "github_url": "",
       "stars_when_analyzed": 0
     }
