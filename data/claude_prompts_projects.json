@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-07T03:00:20.056921",
-  "total_projects": 34432,
+  "last_updated": "2026-12-08T07:26:00.862644",
+  "total_projects": 34435,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240843,6 +240843,24 @@
     "minglink/dsh-workflows": {
       "added_date": "2026-12-07T03:00:20.056912",
       "project_hash": "3f48cf56647bbfd6966b4e06a292c08383fb4f964ac8b952939fa480a7f9dfd6",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "michaelheina/threejs-cinematic-skill-for-agents": {
+      "added_date": "2026-12-08T07:25:58.622909",
+      "project_hash": "793cde5ba1afc0120d3f8ed33332013f73f16480aa74951b51d78e41b14a2aa5",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "acooldora/launch-video-skills": {
+      "added_date": "2026-12-08T07:25:59.692567",
+      "project_hash": "c5d07abb05a45c1e4d0c4436ae299d04693e8e82c33ba10926850a8d4bf73a5d",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "kunguma-vishnu/claude-copy-style": {
+      "added_date": "2026-12-08T07:26:00.862634",
+      "project_hash": "8966a09fd5987a716a055dba90a5cc964f73c1df5fa103b4b830d15c6b787f99",
       "github_url": "",
       "stars_when_analyzed": 0
     }
