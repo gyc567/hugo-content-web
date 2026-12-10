@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-08T07:26:00.862644",
-  "total_projects": 34435,
+  "last_updated": "2026-12-10T10:09:51.411976",
+  "total_projects": 34436,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240861,6 +240861,12 @@
     "kunguma-vishnu/claude-copy-style": {
       "added_date": "2026-12-08T07:26:00.862634",
       "project_hash": "8966a09fd5987a716a055dba90a5cc964f73c1df5fa103b4b830d15c6b787f99",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "rajucs/shiporix-ai-engineering-toolkit": {
+      "added_date": "2026-12-10T10:09:51.411966",
+      "project_hash": "ea72c82b5d459933aea0144b939c2c4eaf416d4fa67cf9eba15d439d7a4051b9",
       "github_url": "",
       "stars_when_analyzed": 0
     }
