@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-10T10:09:51.411976",
-  "total_projects": 34436,
+  "last_updated": "2026-12-11T11:24:01.607427",
+  "total_projects": 34437,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240867,6 +240867,12 @@
     "rajucs/shiporix-ai-engineering-toolkit": {
       "added_date": "2026-12-10T10:09:51.411966",
       "project_hash": "ea72c82b5d459933aea0144b939c2c4eaf416d4fa67cf9eba15d439d7a4051b9",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "agricidaniel/prompting-master-brain": {
+      "added_date": "2026-12-11T11:24:01.607418",
+      "project_hash": "c65533b03f925d31f24a6c4eaf0bf71d9d0ec1f79104e54c4d3abb1d16a4fe1b",
       "github_url": "",
       "stars_when_analyzed": 0
     }
