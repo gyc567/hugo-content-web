@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-11T11:24:01.607427",
-  "total_projects": 34437,
+  "last_updated": "2026-12-13T09:26:34.042558",
+  "total_projects": 34439,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240873,6 +240873,18 @@
     "agricidaniel/prompting-master-brain": {
       "added_date": "2026-12-11T11:24:01.607418",
       "project_hash": "c65533b03f925d31f24a6c4eaf0bf71d9d0ec1f79104e54c4d3abb1d16a4fe1b",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "study8677/awesome-architecture": {
+      "added_date": "2026-12-13T09:26:25.879887",
+      "project_hash": "879c5b9dc55c927e94c61733a770a9d9de6d84c61592dc70f1787ab3f5aafe7a",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "winklore/cartoon-shorts-kit": {
+      "added_date": "2026-12-13T09:26:34.042548",
+      "project_hash": "2ddf640e9b35edd42e1c08f21a527175e07f1d5658332978ea10ca56fb80d357",
       "github_url": "",
       "stars_when_analyzed": 0
     }
