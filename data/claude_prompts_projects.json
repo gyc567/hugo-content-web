@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-13T09:26:34.042558",
-  "total_projects": 34439,
+  "last_updated": "2026-12-15T15:56:02.417280",
+  "total_projects": 34442,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240885,6 +240885,24 @@
     "winklore/cartoon-shorts-kit": {
       "added_date": "2026-12-13T09:26:34.042548",
       "project_hash": "2ddf640e9b35edd42e1c08f21a527175e07f1d5658332978ea10ca56fb80d357",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "openmontageinc/openmontage": {
+      "added_date": "2026-12-15T15:55:35.377000",
+      "project_hash": "5d51ad3a10b5327291d292e7286f7e9d520617b69062d03930c814af6d1c66cf",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "1276486/zero-x-bypass-jailbreak": {
+      "added_date": "2026-12-15T15:55:48.841225",
+      "project_hash": "99a0b46febb0d54422fb661878ae39d7e98def0a34307b450a2e68c1aa4d58f2",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "gamedev-skills/awesome-gamedev-agent-skills": {
+      "added_date": "2026-12-15T15:56:02.417271",
+      "project_hash": "b6d2a2fb22c687907325888fc21bf0490d3db724504fd91b5d9faa87f7a53205",
       "github_url": "",
       "stars_when_analyzed": 0
     }
