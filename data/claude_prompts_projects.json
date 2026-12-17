@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-15T15:56:02.417280",
-  "total_projects": 34442,
+  "last_updated": "2026-12-17T02:03:01.626825",
+  "total_projects": 34443,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240903,6 +240903,12 @@
     "gamedev-skills/awesome-gamedev-agent-skills": {
       "added_date": "2026-12-15T15:56:02.417271",
       "project_hash": "b6d2a2fb22c687907325888fc21bf0490d3db724504fd91b5d9faa87f7a53205",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "yomislight/claude-video-editing": {
+      "added_date": "2026-12-17T02:03:01.626815",
+      "project_hash": "b3a104a1c88fe652448a5fed2cedadd28e4880fc6371c1fa5063645e89a11eab",
       "github_url": "",
       "stars_when_analyzed": 0
     }
