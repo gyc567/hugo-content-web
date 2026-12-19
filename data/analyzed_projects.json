@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-06T02:58:43.018039",
-  "total_projects": 1067,
+  "last_updated": "2026-12-19T01:01:13.201002",
+  "total_projects": 1069,
   "analyzed_projects": {
     "anthropics/claude-code": {
       "added_date": "2025-08-24T14:23:11.615833",
@@ -6408,6 +6408,18 @@
       "project_hash": "501f82f3d0cfcbdd53a050027a45476c0f8c59cff5935a55ebb2a10810879532",
       "github_url": "https://github.com/nyldn/claude-octopus",
       "stars_when_analyzed": 4542
+    },
+    "yetone/magpie": {
+      "added_date": "2026-12-19T01:01:09.783437",
+      "project_hash": "20e0a455b88276e2057bef2b2c3e870f90e8ccd8ceb4382ff61d7cb10fb0a088",
+      "github_url": "https://github.com/yetone/magpie",
+      "stars_when_analyzed": 50230
+    },
+    "zerolu/awesome-seedance": {
+      "added_date": "2026-12-19T01:01:13.200995",
+      "project_hash": "a4f2473501de0fa759f4926569b762fa9117fd312f0b98fda4e6b7d520ee4943",
+      "github_url": "https://github.com/ZeroLu/awesome-seedance",
+      "stars_when_analyzed": 2926
     }
   }
 }
