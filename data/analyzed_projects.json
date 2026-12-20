@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-19T01:01:13.201002",
-  "total_projects": 1069,
+  "last_updated": "2026-12-20T00:29:55.595861",
+  "total_projects": 1072,
   "analyzed_projects": {
     "anthropics/claude-code": {
       "added_date": "2025-08-24T14:23:11.615833",
@@ -6420,6 +6420,24 @@
       "project_hash": "a4f2473501de0fa759f4926569b762fa9117fd312f0b98fda4e6b7d520ee4943",
       "github_url": "https://github.com/ZeroLu/awesome-seedance",
       "stars_when_analyzed": 2926
+    },
+    "baarai/artex": {
+      "added_date": "2026-12-20T00:29:48.249421",
+      "project_hash": "fa6baa5e443cd2151139351d764c6184c2c9e6b03c73eeb894c2e3919f58220b",
+      "github_url": "https://github.com/BaaRai/ARTEX",
+      "stars_when_analyzed": 46857
+    },
+    "mengangs/ipadn": {
+      "added_date": "2026-12-20T00:29:52.009139",
+      "project_hash": "8f154afe5d567e2d445cfd61e55ad7ae568c6c06081638ede2f2d103532de4c5",
+      "github_url": "https://github.com/mengangs/ipadn",
+      "stars_when_analyzed": 3717
+    },
+    "incoai/splash": {
+      "added_date": "2026-12-20T00:29:55.595853",
+      "project_hash": "189fa5f9ac51a42680bb6c17a12c0f0fc47d80fe840bcfa509f10e64104def09",
+      "github_url": "https://github.com/incoai/splash",
+      "stars_when_analyzed": 4502
     }
   }
 }
