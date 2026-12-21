@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-18T01:14:02.441065",
-  "total_projects": 34444,
+  "last_updated": "2026-12-21T00:55:53.533400",
+  "total_projects": 34446,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240915,6 +240915,18 @@
     "lsszz2100/claude_100": {
       "added_date": "2026-12-18T01:14:02.441054",
       "project_hash": "6ca334d53ebc33182d06f6eccd6e31ed0faf86099eab430e72b17da97d214a02",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "yihui-dev/awesome-opus5-5-videos": {
+      "added_date": "2026-12-21T00:55:37.710346",
+      "project_hash": "aab6f478b30fc5f633e34135cfda87d6e620d3e2d9d4e82f364261c764970f08",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "leahycc/claude-skills": {
+      "added_date": "2026-12-21T00:55:53.533391",
+      "project_hash": "039f9097f6c42ce91eaf4b1fe7791c84a651e1cefa946f80094055827002c149",
       "github_url": "",
       "stars_when_analyzed": 0
     }

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-20T00:29:55.595861",
-  "total_projects": 1072,
+  "last_updated": "2026-12-21T00:55:29.300279",
+  "total_projects": 1073,
   "analyzed_projects": {
     "anthropics/claude-code": {
       "added_date": "2025-08-24T14:23:11.615833",
@@ -6438,6 +6438,12 @@
       "project_hash": "189fa5f9ac51a42680bb6c17a12c0f0fc47d80fe840bcfa509f10e64104def09",
       "github_url": "https://github.com/incoai/splash",
       "stars_when_analyzed": 4502
+    },
+    "hotyue/ip-sentinel": {
+      "added_date": "2026-12-21T00:55:29.300269",
+      "project_hash": "53251541f8ba261a17c27cb7344b87c453737b876b76d4f6421f6d2f592263a0",
+      "github_url": "https://github.com/hotyue/IP-Sentinel",
+      "stars_when_analyzed": 2680
     }
   }
 }
