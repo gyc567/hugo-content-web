@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "last_updated": "2026-12-21T00:55:53.533400",
-  "total_projects": 34446,
+  "last_updated": "2026-12-22T03:01:20.016134",
+  "total_projects": 34448,
   "analyzed_projects": {
     "asgeirtj/system_prompts_leaks-2026-05-20T22:06:38Z": {
       "added_date": "2026-08-02T22:55:53.250807",
@@ -240927,6 +240927,18 @@
     "leahycc/claude-skills": {
       "added_date": "2026-12-21T00:55:53.533391",
       "project_hash": "039f9097f6c42ce91eaf4b1fe7791c84a651e1cefa946f80094055827002c149",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "kylesnowschwartz/claude-code-hero": {
+      "added_date": "2026-12-22T03:01:15.517088",
+      "project_hash": "7c79bf9416aa49718dc0e8783f9c0d319d3fecbf5bc471856bf50be72e91ff74",
+      "github_url": "",
+      "stars_when_analyzed": 0
+    },
+    "ananthanarayanan431/llm-engineering-course": {
+      "added_date": "2026-12-22T03:01:20.016126",
+      "project_hash": "4598ed4ff1c50b7b6674a80fbf9bc58b852503fd08a78aa416d72561520f2983",
       "github_url": "",
       "stars_when_analyzed": 0
     }
